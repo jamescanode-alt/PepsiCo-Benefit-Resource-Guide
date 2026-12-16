@@ -1,0 +1,1032 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PepsiCo Retirement Benefits: Advisor Field Guide</title>
+<meta name="description" content="Advisor field guide to PepsiCo's U.S. salaried retirement benefits: the 401(k) Savings Plan, ARC, company match, vesting, 2026 limits, and the frozen pension.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📘</text></svg>">
+<style>
+:root{
+  --cream:#F7F4E9;
+  --cream-deep:#EFE9D6;
+  --ink:#10243F;
+  --ink-soft:#33486A;
+  --blue:#1E55C0;
+  --blue-bright:#2E84D6;
+  --sky:#cfe1f5;
+  --gold:#C08A2D;
+  --gold-soft:#E4C98A;
+  --line:#D8D0BA;
+  --paper:#FDFCF6;
+  --good:#2E7D52;
+  --warn:#B5532A;
+  --client:#6E4B9E;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  background:var(--cream);
+  color:var(--ink);
+  font-family:Georgia,'Times New Roman',serif;
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+}
+.sans{font-family:'Helvetica Neue',Arial,sans-serif}
+
+/* ---------- Layout shell ---------- */
+.wrap{display:flex;max-width:1400px;margin:0 auto;min-height:100vh}
+nav.side{
+  width:262px;flex:0 0 262px;
+  position:sticky;top:0;align-self:flex-start;
+  height:100vh;overflow-y:auto;
+  background:var(--ink);
+  color:var(--cream);
+  padding:30px 0 60px;
+}
+nav.side .brand{padding:0 26px 22px}
+nav.side .brand .logo{font-size:25px;font-weight:bold;letter-spacing:.5px;color:#fff;font-family:Georgia,serif}
+nav.side .brand .team{font-family:'Helvetica Neue',Arial,sans-serif;font-size:10.5px;letter-spacing:4px;color:var(--gold-soft);margin-top:3px}
+nav.side .brand .sub{font-size:12px;color:#9fb4d4;margin-top:14px;line-height:1.5;font-family:'Helvetica Neue',Arial,sans-serif}
+nav.side .planpick{margin-top:16px}
+nav.side .planpick .pp-k{display:block;font-size:9.5px;letter-spacing:1.5px;text-transform:uppercase;color:#7d93b6;margin-bottom:5px;font-family:'Helvetica Neue',Arial,sans-serif}
+nav.side .planpick select{width:100%;padding:9px 30px 9px 11px;background-color:#163459;color:#fff;border:1px solid #24426b;border-radius:6px;font-family:'Helvetica Neue',Arial,sans-serif;font-size:12.5px;letter-spacing:.3px;cursor:pointer;-webkit-appearance:none;appearance:none;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'><path d='M0 0l5 6 5-6z' fill='%23E4C98A'/></svg>");background-repeat:no-repeat;background-position:right 11px center}
+nav.side .planpick select:hover{border-color:var(--gold)}
+nav.side .planpick select:focus{outline:none;border-color:var(--gold)}
+nav.side .navlabel{font-family:'Helvetica Neue',Arial,sans-serif;font-size:10px;letter-spacing:2.5px;color:#7d93b6;padding:18px 26px 8px;text-transform:uppercase}
+nav.side a{
+  display:block;padding:8px 26px 8px 26px;
+  color:#c6d4e8;text-decoration:none;font-size:14px;
+  font-family:'Helvetica Neue',Arial,sans-serif;
+  border-left:3px solid transparent;transition:.15s;
+}
+nav.side a .num{color:var(--gold-soft);font-size:11px;margin-right:9px;letter-spacing:1px}
+nav.side a:hover{background:#163459;color:#fff}
+nav.side a.active{background:#163459;color:#fff;border-left-color:var(--gold)}
+
+main{flex:1;min-width:0;padding:0 0 80px}
+section.block{padding:64px 56px;max-width:880px;border-bottom:1px solid var(--line)}
+@media(max-width:980px){
+  nav.side{display:none}
+  section.block{padding:44px 24px}
+}
+
+/* ---------- Typography ---------- */
+.eyebrow{font-family:'Helvetica Neue',Arial,sans-serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);font-weight:600;margin-bottom:14px}
+h1{font-size:46px;line-height:1.08;font-weight:normal;letter-spacing:-.5px;margin-bottom:18px}
+h2{font-size:34px;line-height:1.12;font-weight:normal;letter-spacing:-.4px;margin-bottom:14px}
+h3{font-size:21px;font-weight:normal;margin:34px 0 12px;color:var(--ink)}
+h4{font-family:'Helvetica Neue',Arial,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--ink-soft);margin:26px 0 10px;font-weight:700}
+p{margin-bottom:14px;font-size:16.5px}
+p.lead{font-size:19px;color:var(--ink-soft);line-height:1.55}
+a.inline{color:var(--blue)}
+strong{font-weight:bold}
+em{color:var(--ink-soft)}
+.small{font-size:13.5px;color:var(--ink-soft);font-family:'Helvetica Neue',Arial,sans-serif}
+
+/* ---------- Hero ---------- */
+.hero{
+  background:linear-gradient(160deg,#10243F 0%,#16345b 60%,#1d4377 100%);
+  color:var(--cream);padding:74px 56px 64px;border-bottom:5px solid var(--gold);
+  position:relative;overflow:hidden;
+}
+.hero .eyebrow{color:var(--gold-soft)}
+.hero h1{color:#fff;max-width:680px}
+.hero p.lead{color:#cdddf2;max-width:620px}
+.hero .gear{position:absolute;right:-90px;top:-40px;width:380px;height:380px;border-radius:50%;
+  background:radial-gradient(circle at 40% 40%, rgba(46,132,214,.28), transparent 60%);pointer-events:none}
+.hero .meta{display:flex;gap:38px;margin-top:34px;flex-wrap:wrap;font-family:'Helvetica Neue',Arial,sans-serif}
+.hero .meta div span{display:block}
+.hero .meta .k{font-size:10.5px;letter-spacing:2px;color:#8fb0d6;text-transform:uppercase}
+.hero .meta .v{font-size:15px;color:#fff;margin-top:3px}
+
+/* ---------- Callouts ---------- */
+.callout{border-left:4px solid var(--blue);background:var(--paper);padding:18px 22px;margin:22px 0;border-radius:0 6px 6px 0}
+.callout.gold{border-left-color:var(--gold);background:#fbf6ea}
+.callout.warn{border-left-color:var(--warn);background:#fbf0ea}
+.callout.good{border-left-color:var(--good);background:#eef6f1}
+.callout .tag{font-family:'Helvetica Neue',Arial,sans-serif;font-size:10.5px;letter-spacing:2px;text-transform:uppercase;font-weight:700;margin-bottom:6px;display:block}
+.callout.gold .tag{color:var(--gold)}
+.callout .tag.blue{color:var(--blue)}
+.callout.warn .tag{color:var(--warn)}
+.callout.good .tag{color:var(--good)}
+.callout.client{border-left-color:var(--client);background:#f2ecf8}
+.callout.client .tag{color:var(--client)}
+.callout p:last-child{margin-bottom:0}
+.callout p{font-size:15.5px}
+
+/* advisor lens recurring box */
+.lens{background:#10243F;color:#e7eefa;border-radius:8px;padding:22px 24px;margin:26px 0;position:relative;overflow:hidden}
+.lens .tag{font-family:'Helvetica Neue',Arial,sans-serif;font-size:10.5px;letter-spacing:2.5px;text-transform:uppercase;color:var(--gold-soft);font-weight:700;display:block;margin-bottom:8px}
+.lens p{color:#dbe5f5;font-size:15.5px}
+.lens p:last-child{margin-bottom:0}
+.lens strong{color:#fff}
+
+/* ---------- Tables ---------- */
+table{width:100%;border-collapse:collapse;margin:20px 0;font-family:'Helvetica Neue',Arial,sans-serif;font-size:14.5px;background:var(--paper)}
+th{background:var(--ink);color:#fff;text-align:left;padding:11px 14px;font-size:11px;letter-spacing:1.2px;text-transform:uppercase;font-weight:600}
+td{padding:11px 14px;border-bottom:1px solid var(--line)}
+tr:last-child td{border-bottom:none}
+tbody tr:nth-child(even){background:#fbf9f1}
+td.num{font-variant-numeric:tabular-nums;text-align:right}
+
+/* Custom Table Utilities */
+table.v-lines th:not(:last-child), table.v-lines td:not(:last-child) { border-right: 1px solid var(--line); }
+table.v-lines th:not(:last-child) { border-right-color: rgba(255, 255, 255, 0.2); }
+.text-center { text-align: center !important; }
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+/* wide tables scroll inside their own container, never the page body */
+.tscroll{overflow-x:auto;margin:20px 0}
+.tscroll table{margin:0;min-width:540px}
+
+/* ---------- Two col ---------- */
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:22px 0}
+@media(max-width:640px){.cols{grid-template-columns:1fr}}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:20px 22px}
+.card h4{margin-top:0}
+.card .big{font-size:30px;color:var(--blue);font-family:Georgia,serif}
+
+/* ---------- Formula strip ---------- */
+.formula{display:flex;align-items:stretch;gap:10px;flex-wrap:wrap;margin:24px 0;font-family:'Helvetica Neue',Arial,sans-serif}
+.fbox{background:var(--blue);color:#fff;border-radius:8px;padding:14px 16px;flex:1;min-width:120px;text-align:center;display:flex;flex-direction:column;justify-content:center}
+.fbox .ft{font-size:11px;letter-spacing:1px;text-transform:uppercase;opacity:.8}
+.fbox .fv{font-size:14px;margin-top:4px;font-weight:600}
+.fbox.alt{background:var(--gold)}
+.fbox.ghost{background:var(--cream-deep);color:var(--ink)}
+.fop{display:flex;align-items:center;justify-content:center;font-size:26px;color:var(--ink-soft);font-family:Georgia,serif;padding:0 2px}
+
+/* ---------- Pillars ---------- */
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:26px 0}
+@media(max-width:720px){.pillars{grid-template-columns:1fr}}
+.pillars.four{grid-template-columns:repeat(4,1fr)}
+@media(max-width:840px){.pillars.four{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.pillars.four{grid-template-columns:1fr}}
+.pillar{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:22px;border-top:4px solid var(--blue)}
+.pillar.b{border-top-color:var(--gold)}
+.pillar.c{border-top-color:var(--good)}
+.pillar.d{border-top-color:var(--ink-soft)}
+.pillar .ico{font-size:24px;margin-bottom:8px}
+.pillar h4{margin:0 0 8px}
+.pillar p{font-size:14px;margin-bottom:0;color:var(--ink-soft)}
+
+/* ---------- Calculator ---------- */
+.calc{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:26px;margin:26px 0;box-shadow:0 2px 14px rgba(16,36,63,.06)}
+.calc .row{display:flex;align-items:center;gap:14px;margin-bottom:16px;flex-wrap:wrap;font-family:'Helvetica Neue',Arial,sans-serif}
+.calc label{flex:0 0 200px;font-size:13.5px;color:var(--ink-soft)}
+.calc input[type=range]{flex:1;min-width:160px;accent-color:var(--blue)}
+.calc input[type=date]{flex:1;min-width:0;max-width:100%;padding:8px 10px;border:1px solid var(--line);border-radius:6px;font-family:'Helvetica Neue',Arial,sans-serif;font-size:14px;background:#fff;color:var(--ink)}
+.calc .out .o.hl .note{color:#9fb4d4;margin-top:8px}
+.calc .val{flex:0 0 110px;text-align:right;font-size:16px;font-weight:600;color:var(--ink);font-variant-numeric:tabular-nums}
+.calc select{flex:1;min-width:0;max-width:100%;padding:7px;border:1px solid var(--line);border-radius:6px;font-family:'Helvetica Neue',Arial,sans-serif;font-size:14px;background:#fff}
+.calc .out{margin-top:18px;padding-top:20px;border-top:2px solid var(--cream-deep);display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:600px){.calc .out{grid-template-columns:1fr}.calc label{flex:0 0 100%}}
+.calc .out .o{background:var(--cream);border-radius:8px;padding:14px 16px}
+.calc .out .o .ol{font-family:'Helvetica Neue',Arial,sans-serif;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:var(--ink-soft)}
+.calc .out .o .ov{font-size:27px;color:var(--blue);margin-top:4px;font-variant-numeric:tabular-nums}
+.calc .out .o.hl{background:var(--ink)}
+.calc .out .o.hl .ol{color:#9fb4d4}
+.calc .out .o.hl .ov{color:var(--gold-soft)}
+.calc .note{font-size:12.5px;color:var(--ink-soft);font-family:'Helvetica Neue',Arial,sans-serif;margin-top:14px;line-height:1.5}
+
+/* eligibility calculator results */
+.calc .num-input{flex:0 0 110px}
+.calc .num-input input{width:100%;padding:8px 10px;border:1px solid var(--line);border-radius:6px;font-family:'Helvetica Neue',Arial,sans-serif;font-size:15px;text-align:right}
+.results{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:20px}
+@media(max-width:680px){.results{grid-template-columns:1fr}}
+.rcard{border-radius:10px;padding:18px;border:1px solid var(--line);background:var(--cream);display:flex;flex-direction:column;min-height:140px}
+.rcard .rlabel{font-family:'Helvetica Neue',Arial,sans-serif;font-size:10.5px;letter-spacing:1.5px;text-transform:uppercase;color:var(--ink-soft);font-weight:700}
+.rcard .rval{font-size:26px;color:var(--ink);margin:8px 0 6px;line-height:1.1}
+.rcard .rdesc{font-family:'Helvetica Neue',Arial,sans-serif;font-size:12.5px;color:var(--ink-soft);line-height:1.45;margin-top:auto}
+.rcard.good{background:#eef6f1;border-color:#bcd9c8}
+.rcard.good .rval{color:var(--good)}
+.rcard.warn{background:#fbf0ea;border-color:#e6c3b2}
+.rcard.warn .rval{color:var(--warn)}
+.rcard.neutral{background:#eef3fb;border-color:#c4d6ef}
+.rcard.neutral .rval{color:var(--blue)}
+.status-banner{margin-top:18px;padding:14px 18px;border-radius:8px;font-family:'Helvetica Neue',Arial,sans-serif;font-size:14.5px;font-weight:600}
+.status-banner.met{background:#10243F;color:#fff}
+.status-banner.met .sb-sub{color:#9fb4d4;font-weight:400;font-size:13px;margin-top:4px;display:block}
+.status-banner.notmet{background:#fbf0ea;color:var(--warn);border:1px solid #e6c3b2}
+.status-banner.notmet .sb-sub{color:#8a4a2e;font-weight:400;font-size:13px;margin-top:4px;display:block}
+
+/* growth bar viz */
+.bars{display:flex;align-items:flex-end;gap:6px;height:150px;margin:16px 0 6px}
+.bars .bcol{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center}
+.bars .bseg{width:100%;border-radius:3px 3px 0 0}
+.bars .s-basic{background:var(--blue)}
+.bars .s-int{background:var(--gold)}
+.bars .blab{font-family:'Helvetica Neue',Arial,sans-serif;font-size:10px;color:var(--ink-soft);margin-top:6px}
+.legend{display:flex;gap:18px;font-family:'Helvetica Neue',Arial,sans-serif;font-size:12.5px;margin-top:6px}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend i{width:12px;height:12px;border-radius:3px;display:inline-block}
+
+/* steps */
+.steps{counter-reset:s;margin:22px 0}
+.step{display:flex;gap:16px;margin-bottom:16px;align-items:flex-start}
+.step .sn{counter-increment:s;flex:0 0 34px;height:34px;border-radius:50%;background:var(--blue);color:#fff;display:flex;align-items:center;justify-content:center;font-family:'Helvetica Neue',Arial,sans-serif;font-weight:700;font-size:15px}
+.step .sn::before{content:counter(s)}
+.step .sc{flex:1;padding-top:3px}
+.step .sc strong{display:block;margin-bottom:2px}
+.step .sc p{font-size:14.5px;margin:0;color:var(--ink-soft)}
+
+/* decision compare */
+.compare{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;margin:24px 0}
+@media(max-width:760px){.compare{grid-template-columns:1fr}}
+.opt{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:20px;display:flex;flex-direction:column}
+.opt h4{margin-top:0;color:var(--ink);font-size:13px}
+.opt .who{font-family:'Helvetica Neue',Arial,sans-serif;font-size:12.5px;color:var(--blue);margin-bottom:12px;font-weight:600}
+.opt ul{list-style:none;font-family:'Helvetica Neue',Arial,sans-serif;font-size:13.5px}
+.opt li{padding:5px 0 5px 20px;position:relative;color:var(--ink-soft)}
+.opt li.pro::before{content:"+";position:absolute;left:0;color:var(--good);font-weight:700}
+.opt li.con::before{content:"–";position:absolute;left:0;color:var(--warn);font-weight:700}
+
+/* glossary */
+.gloss dt{font-weight:bold;margin-top:16px;font-size:16px}
+.gloss dd{margin:3px 0 0;font-size:15px;color:var(--ink-soft)}
+
+/* footer */
+.foot{padding:48px 56px;background:var(--ink);color:#c6d4e8;font-family:'Helvetica Neue',Arial,sans-serif;font-size:13px;line-height:1.7}
+.foot .ftitle{color:#fff;font-size:15px;letter-spacing:1px;margin-bottom:8px;font-weight:600}
+.foot a{color:var(--gold-soft)}
+.foot .disc{margin-top:22px;font-size:11.5px;color:#7d93b6;border-top:1px solid #24426b;padding-top:18px}
+
+/* contacts */
+.contacts{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:20px 0}
+@media(max-width:600px){.contacts{grid-template-columns:1fr}}
+.contact{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:16px 18px;font-family:'Helvetica Neue',Arial,sans-serif}
+.contact .cn{font-weight:700;font-size:14px}
+.contact .cd{font-size:13px;color:var(--ink-soft);margin-top:4px}
+
+.pn{font-family:'Helvetica Neue',Arial,sans-serif;font-size:11px;letter-spacing:2px;color:var(--gold);text-transform:uppercase}
+hr.soft{border:none;border-top:1px solid var(--line);margin:30px 0}
+.tax-chip{display:inline-block;font-family:'Helvetica Neue',Arial,sans-serif;font-size:11px;padding:2px 9px;border-radius:20px;background:var(--cream-deep);color:var(--ink-soft);margin-right:6px}
+
+nav.side .planpick .pp-v{font-family:'Helvetica Neue',Arial,sans-serif;font-size:13px;color:#fff;background:#163459;border:1px solid #24426b;border-radius:6px;padding:9px 11px}
+.mbar{display:none}
+@media(max-width:980px){
+  .mbar{display:flex;position:sticky;top:0;z-index:20;background:var(--ink);color:#fff;padding:10px 16px;gap:12px;align-items:center;justify-content:space-between;border-bottom:3px solid var(--gold);font-family:'Helvetica Neue',Arial,sans-serif}
+  .mbar .mb-brand{font-size:14px;font-weight:600;line-height:1.2}
+  .mbar .mb-brand span{display:block;font-size:9.5px;letter-spacing:2.5px;color:var(--gold-soft);text-transform:uppercase;font-weight:400}
+  .mbar select{max-width:48%;padding:7px 8px;background:#163459;color:#fff;border:1px solid #24426b;border-radius:6px;font-size:12.5px}
+  .hero{padding:48px 20px 40px}
+  .hero h1{font-size:34px}
+  .foot{padding:36px 20px}
+  h2{font-size:28px}
+}
+.srcs{margin:8px 0 0 18px;font-family:'Helvetica Neue',Arial,sans-serif;font-size:14px;color:var(--ink-soft)}
+.srcs li{margin-bottom:8px}
+.calc .out .o .note{margin-top:6px}
+nav.side .brand .logo{font-size:22px;line-height:1.25}
+.calc .out .o.hl .note{color:#9fb4d4}
+.bars .bcol{cursor:default}
+</style>
+</head>
+<body>
+<div class="mbar">
+  <div class="mb-brand">PepsiCo Retirement Benefits <span>Advisor Field Guide</span></div>
+  <select id="mJump" aria-label="Jump to section" onchange="if(this.value)location.hash=this.value;">
+    <option value="">Jump to section…</option>
+  </select>
+</div>
+
+<div class="wrap">
+
+<nav class="side" aria-label="Guide sections">
+  <div class="brand">
+    <div class="logo">PepsiCo Retirement Benefits</div>
+    <div class="team">ADVISOR FIELD GUIDE</div>
+    <div class="planpick">
+      <div class="pp-k">Population</div>
+      <div class="pp-v">U.S. Salaried Employees</div>
+    </div>
+  </div>
+  <div class="navlabel">Foundations</div>
+  <a href="#landscape" class="navitem"><span class="num">01</span>The benefit landscape</a>
+  <a href="#eligibility" class="navitem"><span class="num">02</span>Eligibility &amp; enrollment</a>
+  <div class="navlabel">Company Money</div>
+  <a href="#arc" class="navitem"><span class="num">03</span>The ARC</a>
+  <a href="#arc-calc" class="navitem"><span class="num">04</span>ARC projector</a>
+  <a href="#match" class="navitem"><span class="num">05</span>The company match</a>
+  <a href="#vesting" class="navitem"><span class="num">06</span>Vesting &amp; the 3-year cliff</a>
+  <div class="navlabel">The Savings Plan</div>
+  <a href="#buckets" class="navitem"><span class="num">07</span>Pre-tax, Roth, after-tax</a>
+  <a href="#limits" class="navitem"><span class="num">08</span>2026 limits</a>
+  <a href="#contrib-calc" class="navitem"><span class="num">09</span>Contribution calculator</a>
+  <a href="#investing" class="navitem"><span class="num">10</span>Investment options</a>
+  <a href="#distributions" class="navitem"><span class="num">11</span>Getting money out</a>
+  <div class="navlabel">The Pension</div>
+  <a href="#pension" class="navitem"><span class="num">12</span>The frozen pension</a>
+  <div class="navlabel">Advisor Toolkit</div>
+  <a href="#strategy" class="navitem"><span class="num">13</span>Strategy playbook</a>
+  <a href="#verify" class="navitem"><span class="num">14</span>Open questions to verify</a>
+  <a href="#glossary" class="navitem"><span class="num">15</span>Glossary</a>
+  <a href="#contacts" class="navitem"><span class="num">16</span>Contacts &amp; sources</a>
+</nav>
+
+<main>
+
+<header class="hero">
+  <div class="gear"></div>
+  <div class="eyebrow">Onboarding · Internal Reference</div>
+  <h1>The PepsiCo Salaried Retirement Benefits Guide</h1>
+  <p class="lead">What an advisor needs to read, explain, and advise on for PepsiCo's U.S. salaried employees: the 401(k) Savings Plan, the company-funded Automatic Retirement Contribution, the match, and the legacy pension that froze on January 1, 2026.</p>
+  <div class="meta">
+    <div><span class="k">Plan</span><span class="v">PepsiCo Savings Plan (401(k))</span></div>
+    <div><span class="k">Population</span><span class="v">U.S. salaried employees</span></div>
+    <div><span class="k">Recordkeeper</span><span class="v">Fidelity (NetBenefits)</span></div>
+    <div><span class="k">Source</span><span class="v">Benefits Summary, Feb 2026</span></div>
+  </div>
+</header>
+
+<!-- 01 -->
+<section class="block" id="landscape">
+  <div class="eyebrow">Section 01</div>
+  <h2>The benefit landscape</h2>
+  <p class="lead">A PepsiCo salaried employee's retirement income is built from up to four layers. For anyone hired since 2011, the 401(k) carries almost the entire employer-provided load.</p>
+
+  <div class="pillars four">
+    <div class="pillar">
+      <div class="ico">💼</div>
+      <h4>Savings Plan</h4>
+      <p>PepsiCo's name for its 401(k). Employee pre-tax, Roth, and after-tax money, invested at Fidelity.</p>
+    </div>
+    <div class="pillar b">
+      <div class="ico">🏦</div>
+      <h4>ARC</h4>
+      <p>Automatic Retirement Contribution: 2% to 9% of pay, fully company-funded, deposited whether or not the employee saves.</p>
+    </div>
+    <div class="pillar c">
+      <div class="ico">🤝</div>
+      <h4>Match</h4>
+      <p>50¢ per $1 on pre-tax and Roth deferrals, up to 2% of pay (3% at 10+ years of service).</p>
+    </div>
+    <div class="pillar d">
+      <div class="ico">🏛️</div>
+      <h4>Frozen pension</h4>
+      <p>The PepsiCo Employees Retirement Plan. Closed to new hires since 2011; no new accruals since Jan 1, 2026.</p>
+    </div>
+  </div>
+
+  <div class="lens">
+    <span class="tag">The advisor's lens</span>
+    <p>The defining feature of this package is that <strong>most of the company money arrives without the employee doing anything</strong>. ARC alone can reach 9% of pay. That makes the first conversation less about "are you saving enough to get the match" and more about <strong>what the money is invested in, whether it is vested, and how the employee's own contributions are layered on top</strong>. ARC needs its own investment election, and many employees never make one.</p>
+  </div>
+
+  <div class="callout gold">
+    <span class="tag">Accuracy first</span>
+    <p>Every plan figure in this guide comes from PepsiCo's <em>Retirement Benefits Summary for U.S. Salaried Employees</em> (February 2026). That summary is short and leaves real questions open, which are collected in <a class="inline" href="#verify">Section 14</a>. The official plan documents govern if anything conflicts. <strong>Confirm a client's actual ARC rate, service, vesting, and balances in NetBenefits before advising.</strong></p>
+  </div>
+
+  <div class="callout client">
+    <span class="tag">Client examples</span>
+    <p>Two illustrative clients run through this guide. <strong>Dana Whitfield</strong> is 52, a senior manager hired in 2009 (17 years of service), earning $150,000 base plus a $25,000 bonus. She has a frozen pension, the top ARC tier, and the enhanced match. <strong>Marco Reyes</strong> is 29, an analyst hired in January 2024 (about 2 years 11 months of service), earning $85,000 plus a $6,000 bonus. He has no pension, sits at the bottom of the ARC scale, and is weeks away from his vesting date. Same employer, very different planning problems.</p>
+  </div>
+</section>
+
+<!-- 02 -->
+<section class="block" id="eligibility">
+  <div class="eyebrow">Section 02</div>
+  <h2>Eligibility &amp; enrollment</h2>
+  <p class="lead">Full-time employees are in from day one. The bigger issue is what happens to an employee who never makes an election.</p>
+
+  <h3>Who can participate</h3>
+  <div class="tscroll"><table>
+    <thead><tr><th>Benefit</th><th>Full-time</th><th>Part-time</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Savings Plan (own contributions)</strong></td><td>Eligible on the first day of work</td><td>Eligible after 1,000 hours in the prior year, or at least 500 hours in each of the prior two consecutive years (periods before 2022 don't count)</td></tr>
+      <tr><td><strong>ARC</strong></td><td>Generally all full-time salaried employees, from the first paycheck</td><td>Eligible after 1,000 hours in the prior year (the 500-hour path is not listed for ARC)</td></tr>
+      <tr><td><strong>Match</strong></td><td>All salaried employees, once they start contributing</td><td>Not separately addressed in the summary</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Automatic enrollment</h3>
+  <p>An employee who doesn't enroll within <strong>60 calendar days</strong> of becoming eligible is automatically enrolled at <strong>4% of eligible pay, pre-tax</strong>. For employees hired on or after <strong>January 4, 2021</strong>, that rate then rises <strong>1% a year until it reaches 10%</strong>. Auto-enrolled money, and any contribution without an investment election, goes into the plan's default investment, a Target Date Fund.</p>
+
+  <div class="formula">
+    <div class="fbox ghost"><span class="ft">Day 0</span><span class="fv">Eligible</span></div>
+    <div class="fop">→</div>
+    <div class="fbox ghost"><span class="ft">Day 60</span><span class="fv">No election made</span></div>
+    <div class="fop">→</div>
+    <div class="fbox"><span class="ft">Auto-enrolled</span><span class="fv">4% pre-tax</span></div>
+    <div class="fop">→</div>
+    <div class="fbox alt"><span class="ft">+1% / year</span><span class="fv">Stops at 10%</span></div>
+  </div>
+
+  <div class="lens">
+    <span class="tag">The advisor's lens</span>
+    <p>The 4% default is <strong>exactly enough to capture the full match for employees under 10 years of service, and 2% short at 10 years and beyond</strong>, when the match cap moves to 6% of pay. An auto-enrolled employee who has been escalating for a few years will usually be past 6% by then, but anyone who opted out of escalation or was hired before Jan 4, 2021 can sit at 4% indefinitely. Check the rate at the 10-year anniversary.</p>
+    <p>Auto-enrollment is also <strong>pre-tax by default</strong>. For an early-career employee in a low bracket, switching the default to Roth is often the better trade (<a class="inline" href="#buckets" style="color:var(--gold-soft)">Section 07</a>).</p>
+  </div>
+</section>
+
+<!-- 03 -->
+<section class="block" id="arc">
+  <div class="eyebrow">Section 03 · Company Money</div>
+  <h2>The Automatic Retirement Contribution (ARC)</h2>
+  <p class="lead">ARC is PepsiCo's replacement for the pension it closed to new hires in 2011. It is a non-elective company contribution, a percentage of eligible pay set by the employee's age plus years of service.</p>
+
+  <div class="formula">
+    <div class="fbox"><span class="ft">Whole years</span><span class="fv">Age</span></div>
+    <div class="fop">+</div>
+    <div class="fbox"><span class="ft">PepsiCo</span><span class="fv">Years of service</span></div>
+    <div class="fop">=</div>
+    <div class="fbox alt"><span class="ft">Points</span><span class="fv">Sets the ARC %</span></div>
+  </div>
+
+  <div class="tscroll"><table class="v-lines">
+    <thead><tr><th>Age + service</th><th class="text-center">&lt; 35</th><th class="text-center">35–39</th><th class="text-center">40–44</th><th class="text-center">45–49</th><th class="text-center">50–54</th><th class="text-center">55–59</th><th class="text-center">60–64</th><th class="text-center">65+</th></tr></thead>
+    <tbody><tr><td><strong>ARC % of eligible pay</strong></td><td class="text-center">2%</td><td class="text-center">3%</td><td class="text-center">4%</td><td class="text-center">5%</td><td class="text-center">6%</td><td class="text-center">7%</td><td class="text-center">8%</td><td class="text-center"><strong>9%</strong></td></tr></tbody>
+  </table></div>
+
+  <h3>How it works</h3>
+  <div class="steps">
+    <div class="step"><div class="sn"></div><div class="sc"><strong>Fully company-funded, no contribution required</strong><p>ARC is deposited into the employee's Savings Plan account whether or not they contribute anything themselves.</p></div></div>
+    <div class="step"><div class="sn"></div><div class="sc"><strong>Calculated every paycheck</strong><p>The percentage is set paycheck by paycheck and rises automatically the moment age plus service crosses into the next band. ARC starts with the first paycheck.</p></div></div>
+    <div class="step"><div class="sn"></div><div class="sc"><strong>Eligible pay includes bonus</strong><p>Eligible pay is generally base pay plus annual bonus (if eligible), so the bonus paycheck carries ARC too.</p></div></div>
+    <div class="step"><div class="sn"></div><div class="sc"><strong>Separate investment election</strong><p>ARC has its own investment election. With no election, it goes to the default Target Date Fund.</p></div></div>
+    <div class="step"><div class="sn"></div><div class="sc"><strong>Three-year cliff vesting</strong><p>Leave before three years of service and the entire ARC balance is forfeited. See <a class="inline" href="#vesting">Section 06</a>.</p></div></div>
+  </div>
+
+  <div class="callout">
+    <span class="tag blue">Where to find it in NetBenefits</span>
+    <p>netbenefits.com/pepsico → Savings Plan → <em>Summary</em>. The current ARC percentage appears under <em>Contributions</em>. For the ARC balance, select <em>Show Details</em> in the <em>Sources</em> section.</p>
+  </div>
+
+  <h3>Why ARC accelerates</h3>
+  <p>Age and service both rise by one each year, so points climb by <strong>two a year</strong> for a continuously employed person. Each band is five points wide, which means an employee moves up roughly <strong>one ARC tier every two and a half years</strong>. Someone hired at 30 starts at 30 points (2%) and reaches 65 points (9%) at about age 47.5, after 17.5 years.</p>
+
+  <div class="lens">
+    <span class="tag">The advisor's lens</span>
+    <p>For mid-career hires the clock moves fast. A 45-year-old hire starts at <strong>45 points, already 5%</strong>, and is at 9% after 10 years. That shapes job-change conversations in two ways: a long-tenured employee leaving PepsiCo is often walking away from <strong>9% of pay in non-elective money plus a 3% match</strong>, which a new employer's offer has to beat; and an employee near the next band edge gains a full percentage point on every subsequent paycheck by staying.</p>
+    <p>One technical point for higher earners: qualified-plan contributions are computed on pay up to the IRS compensation limit (<strong>$360,000 in 2026</strong>). PepsiCo maintains a separate nonqualified <em>Automatic Retirement Contribution Equalization Plan</em>, filed with its 10-K, which appears designed to make up ARC on pay above that limit. Confirm whether a high-earning client participates and how it pays out; it is a different asset with different creditor and distribution rules.</p>
+  </div>
+
+  <div class="callout client">
+    <span class="tag">Client example</span>
+    <p><strong>Dana</strong> is 52 with 17 years: <strong>69 points, the 9% tier</strong>. On $175,000 of eligible pay (base plus bonus), ARC is <strong>$15,750 a year</strong>. <strong>Marco</strong> is 29 with 2 full years: <strong>31 points, 2%</strong>, or <strong>$1,820</strong> on $91,000. He crosses 35 points in about two years and moves to 3%. Neither of them has to contribute a dollar to receive it.</p>
+  </div>
+</section>
+
+<!-- 04 -->
+<section class="block" id="arc-calc">
+  <div class="eyebrow">Section 04 · Interactive</div>
+  <h2>ARC projector</h2>
+  <p class="lead">Enter a client's age, service, and eligible pay to see today's ARC, when it next steps up, and a year-by-year path to the 9% tier. Use it live in a first meeting.</p>
+
+  <div class="calc" id="arcCalc">
+    <div class="row"><label for="aAge">Current age (whole years)</label><input type="range" id="aAge" min="18" max="75" value="35"><span class="val" id="aAgeV">35</span></div>
+    <div class="row"><label for="aSvc">Years of service</label><input type="range" id="aSvc" min="0" max="45" value="5"><span class="val" id="aSvcV">5</span></div>
+    <div class="row"><label for="aPay">Eligible pay (base + bonus)</label><input type="range" id="aPay" min="30000" max="500000" step="1000" value="110000"><span class="val" id="aPayV">$110,000</span></div>
+    <div class="row"><label for="aGrow">Annual pay growth</label><input type="range" id="aGrow" min="0" max="6" step="0.5" value="3"><span class="val" id="aGrowV">3.0%</span></div>
+    <div class="out">
+      <div class="o hl"><div class="ol">Points today</div><div class="ov" id="aPts">40</div></div>
+      <div class="o"><div class="ol">ARC rate today</div><div class="ov" id="aRate">4%</div></div>
+      <div class="o"><div class="ol">ARC this year</div><div class="ov" id="aAmt">$4,400</div></div>
+      <div class="o"><div class="ol">Next step-up</div><div class="ov" id="aNext" style="font-size:20px">—</div></div>
+    </div>
+    <h4 style="margin-top:22px">Projected ARC dollars per year, next 15 years</h4>
+    <div class="bars" id="aBars" role="img" aria-label="Projected annual ARC contributions"></div>
+    <div class="legend"><span><i style="background:var(--blue)"></i>ARC dollars</span><span><i style="background:var(--gold)"></i>Year the rate steps up</span></div>
+    <div class="note" id="aNote"></div>
+    <div class="note">Assumes continuous employment, points rising two per year, and pay capped at the 2026 IRS compensation limit of $360,000 for the qualified-plan ARC. Educational estimate only: PepsiCo determines the rate each paycheck from exact age and service, so the actual step-up date can differ by months. Investment growth is not included.</div>
+  </div>
+</section>
+
+<!-- 05 -->
+<section class="block" id="match">
+  <div class="eyebrow">Section 05 · Company Money</div>
+  <h2>The company match</h2>
+  <p class="lead">On top of ARC, PepsiCo matches half of what the employee defers as pre-tax or Roth, up to a cap that rises at 10 years of service.</p>
+
+  <div class="tscroll"><table>
+    <thead><tr><th>Years of service</th><th>PepsiCo contributes</th><th class="text-center">Defer at least</th><th class="text-center">Max match</th></tr></thead>
+    <tbody>
+      <tr><td>Under 10 years</td><td>50¢ per $1 on the first 4% of pay</td><td class="text-center"><strong>4%</strong></td><td class="text-center">2% of pay</td></tr>
+      <tr><td>10 years or more</td><td>50¢ per $1 on the first 6% of pay</td><td class="text-center"><strong>6%</strong></td><td class="text-center">3% of pay</td></tr>
+    </tbody>
+  </table></div>
+
+  <div class="cols">
+    <div class="card"><h4>What gets matched</h4><p class="small" style="font-size:14px">Pre-tax and Roth deferrals. <strong>After-tax contributions are not matched.</strong> The employee must be contributing their own money; match starts with the first contribution.</p></div>
+    <div class="card"><h4>How it's calculated</h4><p class="small" style="font-size:14px">Each paycheck, on that paycheck's deferrals. The summary does not mention a year-end true-up, which matters for anyone who hits the IRS limit early (below).</p></div>
+  </div>
+
+  <div class="callout warn">
+    <span class="tag">The front-loading trap</span>
+    <p>Because the match is figured <strong>per paycheck</strong> and payroll <strong>automatically stops deductions</strong> once the employee hits the IRS deferral limit, a high earner contributing a large percentage can max out in, say, September. Every paycheck after that has no deferral and, unless the plan trues up, <strong>no match</strong>. The <a class="inline" href="#contrib-calc">contribution calculator</a> estimates the paycheck where this happens. Until a true-up is confirmed with Fidelity, the safe approach is to set a rate that spreads deferrals across all pay periods, including the bonus check.</p>
+  </div>
+
+  <div class="lens">
+    <span class="tag">The advisor's lens</span>
+    <p>Combined with ARC, a 10-year employee at 65+ points receives <strong>12% of pay in company money</strong> (9% ARC + 3% match) for a 6% deferral. The match is the only piece the employee controls, so the two checks are simple: <strong>is the deferral at least 4% (or 6% at 10+ years), and does it last all year?</strong> Mark the 10-year service anniversary on the calendar; it is a free 1% of pay for anyone who raises their rate.</p>
+  </div>
+
+  <div class="callout client">
+    <span class="tag">Client example</span>
+    <p><strong>Dana</strong> (17 years) defers 10%, well above the 6% she needs, so she gets the full 3%: <strong>$5,250</strong>. Her total company money is $15,750 ARC + $5,250 match = <strong>$21,000, 12% of pay</strong>. <strong>Marco</strong> was auto-enrolled at 4% in 2024 and has escalated to 6%; he gets the full 2%, <strong>$1,820</strong>. If he had opted out of escalation at 3%, he'd be leaving 0.5% of pay, about $455 a year, on the table.</p>
+  </div>
+</section>
+
+<!-- 06 -->
+<section class="block" id="vesting">
+  <div class="eyebrow">Section 06 · Company Money</div>
+  <h2>Vesting &amp; the three-year cliff</h2>
+  <p class="lead">Employee money is always theirs. Company money is all-or-nothing until three years of service.</p>
+
+  <div class="tscroll"><table>
+    <thead><tr><th>Source</th><th>Vesting</th><th>If the employee leaves before 3 years</th></tr></thead>
+    <tbody>
+      <tr><td>Pre-tax, Roth, after-tax, and their earnings</td><td><strong>100% immediately</strong></td><td>Keeps all of it</td></tr>
+      <tr><td>Company match</td><td>3-year cliff ("generally")</td><td>Forfeits the <strong>entire</strong> match balance</td></tr>
+      <tr><td>ARC</td><td>3-year cliff</td><td>Forfeits the <strong>entire</strong> ARC balance</td></tr>
+    </tbody>
+  </table></div>
+
+  <div class="lens">
+    <span class="tag">The advisor's lens</span>
+    <p>This is a cliff, not a schedule: at two years and eleven months the company money is worth zero to a departing employee; a month later it is worth 100%. For a young employee weighing an outside offer, <strong>the unvested balance belongs in the offer comparison</strong>, and a start date that lands just after the three-year mark can be worth thousands. The summary says match vesting is "generally" three years, which suggests exceptions (death, disability, or normal retirement age are common ones). Confirm the specifics before relying on them.</p>
+  </div>
+
+  <div class="callout client">
+    <span class="tag">Client example</span>
+    <p><strong>Marco</strong> started in January 2024 and has an outside offer that wants him to start this month. Leaving now, at 2 years 11 months, would forfeit nearly three years of ARC and match, roughly <strong>$10,000 plus earnings</strong>. Negotiating a start date after his late-January 2027 anniversary keeps all of it. That single conversation is worth more than any fund change.</p>
+  </div>
+</section>
+
+<!-- 07 -->
+<section class="block" id="buckets">
+  <div class="eyebrow">Section 07 · The Savings Plan</div>
+  <h2>Pre-tax, Roth, and after-tax</h2>
+  <p class="lead">The employee chooses how their own money goes in. Three buckets, plus the two company sources, make up the account.</p>
+
+  <div class="compare">
+    <div class="opt">
+      <h4>① Pre-tax (traditional)</h4>
+      <div class="who">Lowers taxable income now</div>
+      <ul>
+        <li class="pro">Deduction at today's marginal rate</li>
+        <li class="pro">Matched</li>
+        <li class="con">Withdrawals taxed as ordinary income</li>
+        <li class="con">Adds to RMDs and retirement-year MAGI</li>
+      </ul>
+    </div>
+    <div class="opt">
+      <h4>② Roth</h4>
+      <div class="who">Tax now, tax-free later</div>
+      <ul>
+        <li class="pro">Qualified withdrawals and earnings tax-free</li>
+        <li class="pro">Matched</li>
+        <li class="pro">Doesn't raise MAGI in retirement (IRMAA, Social Security taxation)</li>
+        <li class="con">No current deduction</li>
+      </ul>
+    </div>
+    <div class="opt">
+      <h4>③ After-tax (non-Roth)</h4>
+      <div class="who">Above the deferral limit</div>
+      <ul>
+        <li class="pro">Room up to the $72,000 total limit</li>
+        <li class="pro">Contributions withdrawable any time without penalty</li>
+        <li class="con">Not matched</li>
+        <li class="con">Earnings taxable; 10% penalty on earnings before 59½</li>
+        <li class="con">HCEs capped at 10% of pay</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3>Pre-tax vs. Roth: a career-stage decision</h3>
+  <div class="cols">
+    <div class="card"><h4>Early career → lean Roth</h4><p class="small" style="font-size:14px">Lower bracket today, decades of tax-free growth ahead. Auto-enrollment defaults to pre-tax, so this is a deliberate switch the employee has to make.</p></div>
+    <div class="card"><h4>Peak earning → lean pre-tax</h4><p class="small" style="font-size:14px">A senior employee in a high bracket values the deduction, especially if early-retirement years before Social Security and RMDs offer a lower-bracket window for Roth conversions.</p></div>
+  </div>
+  <p>It is rarely all-or-nothing. Holding both pre-tax and Roth money gives the client a lever to manage taxable income year by year in retirement.</p>
+
+  <div class="callout warn">
+    <span class="tag">Mandatory Roth catch-up for high earners</span>
+    <p>Anyone who earned <strong>more than $150,000 in FICA wages in the prior year</strong> must make catch-up contributions as <strong>Roth</strong>, not pre-tax. For a 50+ high earner this changes the tax math on the last $8,000 (or more) of contributions; plan the year's withholding accordingly.</p>
+  </div>
+
+  <h3>After-tax contributions and the "mega backdoor Roth"</h3>
+  <p>The after-tax bucket is valuable mainly for what can be done with it next: if a plan allows after-tax dollars to be converted to Roth promptly (in-plan, or by in-service rollover to a Roth IRA), only the small amount of growth before conversion is taxed and everything afterward grows tax-free. <strong>PepsiCo's summary says after-tax contributions can be withdrawn at any time, and the plan's 2024 Form 11-K confirms in-service distributions of after-tax money "under certain circumstances."</strong> That makes a rollover of after-tax dollars to a Roth IRA look feasible, but neither document mentions an in-plan Roth conversion. Before recommending the strategy, confirm with Fidelity how often in-service after-tax withdrawals are allowed and whether the earnings can be split off to a traditional IRA.</p>
+
+  <div class="callout">
+    <span class="tag blue">Annual Increase Program</span>
+    <p>Any participant can schedule automatic yearly increases of 1% or more, on a date they choose, within the plan's pre-tax and Roth limits. It is the easiest way to move a client from "enough for the match" toward the limit without a recurring conversation.</p>
+  </div>
+</section>
+
+<!-- 08 -->
+<section class="block" id="limits">
+  <div class="eyebrow">Section 08 · The Savings Plan</div>
+  <h2>2026 contribution limits</h2>
+  <p class="lead">Two separate ceilings apply, and mixing them up is the most common error in 401(k) planning.</p>
+
+  <div class="tscroll"><table class="v-lines">
+    <thead><tr><th></th><th>402(g) deferral limit</th><th>415(c) annual additions limit</th></tr></thead>
+    <tbody>
+      <tr><td><strong>What it caps</strong></td><td>Employee pre-tax + Roth deferrals</td><td><strong>All</strong> money in for the year</td></tr>
+      <tr><td><strong>Counts toward it</strong></td><td>Pre-tax · Roth</td><td>Pre-tax · Roth · after-tax · ARC · match</td></tr>
+      <tr><td><strong>Doesn't count</strong></td><td>ARC · match · after-tax · catch-up</td><td>Catch-up</td></tr>
+      <tr><td><strong>Under 50</strong></td><td class="num">$24,500</td><td class="num">$72,000</td></tr>
+      <tr><td><strong>Age 50–59 or 64+</strong> (+$8,000 catch-up)</td><td class="num">$32,500</td><td class="num">$80,000</td></tr>
+      <tr><td><strong>Age 60–63</strong> (+$11,250 super catch-up)</td><td class="num">$35,750</td><td class="num">$83,250</td></tr>
+    </tbody>
+  </table></div>
+  <p class="small">Plan limit: up to 50% of eligible pay per pay period. Other 2026 figures: IRS compensation limit $360,000; highly compensated employee threshold $160,000 of 2025 pay. Source: IRS release IR-2025-111 and Notice 2025-67.</p>
+
+  <div class="callout warn">
+    <span class="tag">Discrepancy to resolve: the age 60–63 catch-up</span>
+    <p>PepsiCo's February 2026 summary lists the age 60–63 catch-up as <strong>$12,000</strong>. The IRS's 2026 figure is <strong>$11,250</strong>. This guide and its calculator use the IRS figure. PepsiCo payroll monitors the limits, so the practical risk is low, but don't quote $12,000 to a client.</p>
+  </div>
+
+  <div class="lens">
+    <span class="tag">The advisor's lens</span>
+    <p>ARC makes the 415(c) ceiling more relevant at PepsiCo than at most employers, because up to 12% of pay is already counted against it before the employee saves a dollar after-tax. The sequence to coach: <strong>capture the full match every paycheck → fill the 402(g) limit (pre-tax or Roth by career stage) → use remaining 415(c) room for after-tax, if conversion is available → convert promptly</strong>. Excess after-tax contributions are refunded per plan rules, and HCEs are limited to 10% of pay after-tax.</p>
+  </div>
+
+  <div class="callout client">
+    <span class="tag">Client example</span>
+    <p><strong>Dana</strong> is an HCE (2025 pay over $160,000) and 52. Her 415(c) math for 2026: $72,000 − $24,500 deferrals − $21,000 company money = <strong>$26,500</strong> of room. But the HCE cap limits her after-tax to 10% of $175,000, <strong>$17,500</strong>. Her $8,000 catch-up sits outside both limits, and because her FICA wages topped $150,000, <strong>it must be Roth</strong>.</p>
+  </div>
+</section>
+
+<!-- 09 -->
+<section class="block" id="contrib-calc">
+  <div class="eyebrow">Section 09 · Interactive</div>
+  <h2>Contribution &amp; company-money calculator</h2>
+  <p class="lead">Model a full year: the employee's deferrals, ARC, match, vesting, remaining room for after-tax, and whether deferrals run out before year-end.</p>
+
+  <div class="calc" id="cCalc">
+    <div class="row"><label for="cBase">Base salary</label><input type="range" id="cBase" min="30000" max="500000" step="1000" value="120000"><span class="val" id="cBaseV">$120,000</span></div>
+    <div class="row"><label for="cBonus">Annual bonus</label><input type="range" id="cBonus" min="0" max="250000" step="1000" value="15000"><span class="val" id="cBonusV">$15,000</span></div>
+    <div class="row"><label for="cAge">Age at year-end</label><input type="range" id="cAge" min="18" max="75" value="45"><span class="val" id="cAgeV">45</span></div>
+    <div class="row"><label for="cSvc">Years of service</label><input type="range" id="cSvc" min="0" max="45" value="8"><span class="val" id="cSvcV">8</span></div>
+    <div class="row"><label for="cDef">Pre-tax + Roth deferral rate</label><input type="range" id="cDef" min="0" max="50" value="6"><span class="val" id="cDefV">6%</span></div>
+    <div class="row"><label for="cAt">After-tax rate</label><input type="range" id="cAt" min="0" max="40" value="0"><span class="val" id="cAtV">0%</span></div>
+    <div class="row"><label for="cHce">Prior-year pay over $160,000 (HCE)?</label><select id="cHce"><option value="auto">Estimate from this year's pay</option><option value="yes">Yes</option><option value="no">No</option></select></div>
+    <div class="row"><label for="cFica">Prior-year FICA wages over $150,000?</label><select id="cFica"><option value="auto">Estimate from this year's pay</option><option value="yes">Yes</option><option value="no">No</option></select></div>
+
+    <div class="out">
+      <div class="o"><div class="ol">ARC</div><div class="ov" id="oArc">—</div><div class="note" id="oArcN"></div></div>
+      <div class="o"><div class="ol">Match</div><div class="ov" id="oMatch">—</div><div class="note" id="oMatchN"></div></div>
+      <div class="o"><div class="ol">Employee deferrals</div><div class="ov" id="oDef">—</div><div class="note" id="oDefN"></div></div>
+      <div class="o"><div class="ol">After-tax</div><div class="ov" id="oAt">—</div><div class="note" id="oAtN"></div></div>
+      <div class="o hl"><div class="ol">Total into the plan</div><div class="ov" id="oTot">—</div><div class="note" id="oTotN"></div></div>
+      <div class="o"><div class="ol">Room left under 415(c)</div><div class="ov" id="oRoom">—</div><div class="note" id="oRoomN"></div></div>
+    </div>
+    <div id="cBanner"></div>
+    <div class="note">Assumes 26 biweekly paychecks with the bonus paid in a single paycheck in March, deferral elections applied to every paycheck including the bonus, pay capped at the $360,000 compensation limit, and no year-end match true-up (not confirmed either way). Age 50+ catch-up is modeled as the same deferral rate continuing past $24,500 up to the catch-up limit, as PepsiCo payroll raises the limit automatically. Educational estimate, not a payroll calculation; confirm actual figures in NetBenefits.</div>
+  </div>
+</section>
+
+<!-- 10 -->
+<section class="block" id="investing">
+  <div class="eyebrow">Section 10 · The Savings Plan</div>
+  <h2>Investment options</h2>
+  <p class="lead">Three tiers, from fully hands-off to fully self-directed.</p>
+
+  <div class="compare">
+    <div class="opt">
+      <h4>Option 1 · Pre-packaged</h4>
+      <div class="who">Target Date Funds</div>
+      <ul>
+        <li class="pro">Professionally managed, diversified</li>
+        <li class="pro">Glide path grows more conservative near the target year</li>
+        <li class="con">One-size allocation for everyone born in the same window</li>
+      </ul>
+      <p class="small" style="margin-top:10px">Also the <strong>plan default</strong> for any money with no election.</p>
+    </div>
+    <div class="opt">
+      <h4>Option 2 · Pick your own</h4>
+      <div class="who">Core funds + Target Date Funds</div>
+      <ul>
+        <li class="pro">Build a custom mix from the core lineup</li>
+        <li class="pro">Can coordinate with outside assets</li>
+        <li class="con">Requires rebalancing discipline</li>
+      </ul>
+    </div>
+    <div class="opt">
+      <h4>Option 3 · Self-directed</h4>
+      <div class="who">Fidelity BrokerageLink®</div>
+      <ul>
+        <li class="pro">Wider range of stocks and mutual funds</li>
+        <li class="con">No PepsiCo oversight of the investments</li>
+        <li class="con">Additional fees</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="callout warn">
+    <span class="tag">Two elections, not one</span>
+    <p>ARC requires a <strong>separate investment election</strong> from the employee's own contributions. A client who carefully chose a mix for their deferrals may still have every ARC dollar sitting in the default Target Date Fund. For a long-tenured employee that can be the largest source in the account. Check both in NetBenefits → Savings Plan → <em>Investments</em>.</p>
+  </div>
+
+  <div class="lens">
+    <span class="tag">The advisor's lens</span>
+    <p>Target Date Funds are a reasonable default, but they ignore everything outside the plan: a spouse's portfolio, a frozen pension's guaranteed income, a large taxable account. Once those are known, the "pick your own" tier lets the 401(k) be positioned as one sleeve of the household allocation rather than a self-contained portfolio. A frozen pension, for example, behaves like a bond allocation and can justify more equity in the 401(k).</p>
+  </div>
+</section>
+
+<!-- 11 -->
+<section class="block" id="distributions">
+  <div class="eyebrow">Section 11 · The Savings Plan</div>
+  <h2>Getting money out</h2>
+  <p class="lead">PepsiCo's summary is brief here and sends most of these decisions to a Healthy Money coach or Fidelity. The plan-specific terms below come from the Savings Plan's Form 11-K for 2024. Plan terms can change, so confirm current rules before acting.</p>
+
+  <h3>In-service withdrawals</h3>
+  <div class="tscroll"><table>
+    <thead><tr><th>Withdrawal type</th><th>When it's available</th><th>Notes</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Age 59½</strong></td><td>Once the employee reaches 59½</td><td>No 10% early-withdrawal penalty. Confirm which sources can be taken and whether ARC is included.</td></tr>
+      <tr><td><strong>After-tax contributions</strong></td><td>Any age, "under certain circumstances"</td><td>Contributions come out penalty-free. Earnings are taxable and penalized before 59½.</td></tr>
+      <tr><td><strong>Rollover contributions</strong></td><td>Any age, "under certain circumstances"</td><td>Money rolled in from a prior employer's plan or an IRA</td></tr>
+      <tr><td><strong>Vested company match</strong></td><td>"Under certain circumstances"</td><td>The 11-K doesn't say what those circumstances are. Confirm with Fidelity.</td></tr>
+      <tr><td><strong>Hardship</strong></td><td>On a qualifying hardship</td><td>For buying a primary residence, higher education, or unreimbursed medical bills, among others. <strong>Can't come from company contributions.</strong></td></tr>
+    </tbody>
+  </table></div>
+  <p class="small">The 11-K never mentions ARC by name. Whether vested ARC can be withdrawn while working, or only at 59½ or separation, is still an open question (<a class="inline" href="#verify">Section 14</a>).</p>
+
+  <h3>While employed</h3>
+  <div class="cols">
+    <div class="card"><h4>Loans</h4><p class="small" style="font-size:14px">Requires a vested balance of at least <strong>$2,000</strong>. Maximum is the lesser of <strong>$50,000</strong> (reduced for prior loans) or <strong>50% of the vested balance</strong>. Personal loans run 1–5 years; primary-residence loans up to 15 years. Loans can't come from company money. Requested on NetBenefits. PepsiCo recommends talking to a coach or advisor first, because borrowing lowers the final balance.</p></div>
+    <div class="card"><h4>After-tax money</h4><p class="small" style="font-size:14px">After-tax <strong>contributions</strong> can be withdrawn at any time without penalty. The <strong>earnings</strong> on them are taxable and penalized before age 59½. Withdrawals typically include a pro-rata share of earnings.</p></div>
+  </div>
+
+  <h3>At separation or retirement</h3>
+  <p>Distribution options at retirement aren't detailed in the summary; it directs employees to Fidelity or Healthy Money. The general levers to check:</p>
+
+  <div class="callout warn">
+    <span class="tag">The Rule of 55</span>
+    <p>An employee who separates in or after the year they turn 55 can generally take withdrawals from the 401(k) <strong>without the 10% early-withdrawal penalty</strong>, as long as the money stays in the plan. <strong>Rolling it to an IRA gives that up</strong> until 59½. For a 55–59 retiree, consider leaving enough in the plan to fund the bridge years.</p>
+  </div>
+
+  <div class="callout warn">
+    <span class="tag">Outstanding loans</span>
+    <p>A loan still open at separation must be handled deliberately: repay it, keep paying it if the plan allows, or accept that the unpaid balance becomes a taxable distribution (plus penalty under 59½). An overlooked loan is a common rollover surprise.</p>
+  </div>
+
+  <div class="callout">
+    <span class="tag blue">Other checks at separation</span>
+    <p><strong>Vesting:</strong> anything unvested is forfeited (<a class="inline" href="#vesting">Section 06</a>). <strong>Rollovers:</strong> a direct rollover avoids the mandatory 20% federal withholding on a check made out to the client. <strong>After-tax basis:</strong> after-tax contributions can generally be split out and rolled to a Roth IRA, with earnings going to a traditional IRA. <strong>Employer stock:</strong> the plan has a <strong>PepsiCo Common Stock Fund</strong> with an ESOP component, about 9% of plan assets at the end of 2024. If the client holds it, check the cost basis and consider net unrealized appreciation (NUA) before rolling it over. <strong>Small balances:</strong> under the 2024 terms, vested balances of $5,000 or less are paid in a lump sum. Balances over $1,000 with no election go to a Fidelity rollover IRA. That threshold may have risen to $7,000 under SECURE 2.0.</p>
+  </div>
+</section>
+
+<!-- 12 -->
+<section class="block" id="pension">
+  <div class="eyebrow">Section 12 · The Pension</div>
+  <h2>The frozen PepsiCo Employees Retirement Plan</h2>
+  <p class="lead">A traditional defined-benefit pension for salaried employees. It matters only for clients hired before 2011, but for them it can be a meaningful source of guaranteed income.</p>
+
+  <div class="formula">
+    <div class="fbox ghost"><span class="ft">Before Jan 1, 2011</span><span class="fv">Open, accruing</span></div>
+    <div class="fop">→</div>
+    <div class="fbox"><span class="ft">Jan 1, 2011</span><span class="fv">Closed to new entrants</span></div>
+    <div class="fop">→</div>
+    <div class="fbox alt"><span class="ft">Jan 1, 2026</span><span class="fv">Frozen to future accruals</span></div>
+  </div>
+
+  <div class="tscroll"><table>
+    <thead><tr><th>Client hired</th><th>Pension status</th></tr></thead>
+    <tbody>
+      <tr><td>Before January 1, 2011</td><td><strong>May have a frozen accrued benefit.</strong> No further accruals after Dec 31, 2025.</td></tr>
+      <tr><td>On or after January 1, 2011</td><td>Never eligible. ARC is the replacement.</td></tr>
+    </tbody>
+  </table></div>
+
+  <div class="lens">
+    <span class="tag">The advisor's lens</span>
+    <p>A freeze changes the "stay or go" math. The benefit no longer grows with pay or service, so <strong>the classic argument for staying to accrue more pension is gone</strong>. What may still be in play: early-retirement eligibility or subsidies that depend on age and service (many frozen plans keep counting service for eligibility even after accruals stop), and the timing of commencement. The summary doesn't say which applies here, so get the client's pension statement from Fidelity before building a retirement date around it.</p>
+    <p>If a lump sum is offered, its value moves inversely with interest rates, and a married participant generally needs notarized spousal consent to elect anything other than a joint-and-survivor annuity. Treat the pension as the household's bond-like floor when setting the 401(k) allocation.</p>
+  </div>
+
+  <div class="callout client">
+    <span class="tag">Client example</span>
+    <p><strong>Dana</strong>, hired in 2009, accrued roughly 16 years of pension benefit before the freeze. Her statement shows the frozen accrued benefit payable at normal retirement age; that figure is now fixed. Her retirement plan has three guaranteed-to-growth layers: the frozen pension, Social Security, and a 401(k) that is now receiving 12% of pay in company money. <strong>Marco</strong>, hired in 2023, has no pension at all.</p>
+  </div>
+</section>
+
+<!-- 13 -->
+<section class="block" id="strategy">
+  <div class="eyebrow">Section 13 · Advisor Toolkit</div>
+  <h2>Strategy playbook</h2>
+  <p class="lead">The highest-value checks for a PepsiCo salaried client, roughly in order of impact.</p>
+
+  <div class="steps">
+    <div class="step"><div class="sn"></div><div class="sc"><strong>Make the ARC investment election</strong><p>Confirm ARC isn't sitting in the default by accident. It's often the largest company source in the account.</p></div></div>
+    <div class="step"><div class="sn"></div><div class="sc"><strong>Capture the full match, all year</strong><p>Defer at least 4% (6% at 10+ years), and set the rate so deferrals don't stop before the last paycheck.</p></div></div>
+    <div class="step"><div class="sn"></div><div class="sc"><strong>Re-check at the 10-year anniversary</strong><p>The match cap rises from 4% to 6% of pay. Anyone still at 4% misses 1% of pay.</p></div></div>
+    <div class="step"><div class="sn"></div><div class="sc"><strong>Time any departure around the 3-year cliff</strong><p>Leaving even a few weeks early forfeits all ARC and match.</p></div></div>
+    <div class="step"><div class="sn"></div><div class="sc"><strong>Pick pre-tax vs. Roth deliberately</strong><p>Auto-enrollment defaults to pre-tax. Early-career clients often belong in Roth; high earners 50+ must use Roth for catch-up.</p></div></div>
+    <div class="step"><div class="sn"></div><div class="sc"><strong>Size after-tax only if conversion is available</strong><p>Confirm in-plan Roth conversion or in-service rollover first. Respect the HCE 10% cap and the 415(c) room after ARC.</p></div></div>
+    <div class="step"><div class="sn"></div><div class="sc"><strong>Coordinate with the frozen pension (pre-2011 hires)</strong><p>Get the accrued benefit statement and treat it as part of the household's fixed income.</p></div></div>
+    <div class="step"><div class="sn"></div><div class="sc"><strong>Plan the separation</strong><p>Rule of 55, outstanding loans, after-tax basis, and NUA on PepsiCo stock, before any rollover.</p></div></div>
+    <div class="step"><div class="sn"></div><div class="sc"><strong>High earners: ask about ARC Equalization</strong><p>ARC on pay above $360,000 may sit in a nonqualified plan with different rules.</p></div></div>
+  </div>
+
+  <div class="callout">
+    <span class="tag blue">A free resource to point clients to</span>
+    <p>PepsiCo's <strong>Healthy Money</strong> program provides free, confidential one-on-one financial coaching through PricewaterhouseCoopers, plus tools and articles on the <em>nudge</em> platform. It is a useful complement for budgeting and debt questions, and the plan's designated first stop before loans and withdrawals.</p>
+  </div>
+</section>
+
+<!-- 14 -->
+<section class="block" id="verify">
+  <div class="eyebrow">Section 14 · Advisor Toolkit</div>
+  <h2>Open questions to verify</h2>
+  <p class="lead">The February 2026 summary leaves these unanswered. Confirm with Fidelity (1-800-632-2014) or the plan documents before advising on them.</p>
+
+  <div class="tscroll"><table>
+    <thead><tr><th>Question</th><th>Why it matters</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Is there a year-end match true-up?</strong></td><td>Without one, hitting the deferral limit early forfeits match on remaining paychecks.</td></tr>
+      <tr><td><strong>How often can after-tax money come out in service, and can earnings be split to a traditional IRA?</strong> Is there an in-plan Roth conversion?</td><td>Decides how well the mega-backdoor Roth strategy works.</td></tr>
+      <tr><td><strong>Can vested ARC be withdrawn in service?</strong> What are the "certain circumstances" for vested match?</td><td>The 11-K doesn't name ARC and leaves the conditions undefined.</td></tr>
+      <tr><td><strong>Age 60–63 catch-up: $12,000 (summary) or $11,250 (IRS)?</strong></td><td>Avoid quoting the wrong number.</td></tr>
+      <tr><td><strong>Exceptions to 3-year vesting</strong> (death, disability, retirement age, layoff)?</td><td>The summary says match vesting is "generally" three years.</td></tr>
+      <tr><td><strong>Loans:</strong> how many can be outstanding at once, current interest rate, and what happens at separation.</td><td>The 11-K gives the maximum and terms but not these.</td></tr>
+      <tr><td><strong>Distribution options</strong>: partial withdrawals, installments, annuity purchase.</td><td>Shapes whether to keep money in the plan in retirement.</td></tr>
+      <tr><td><strong>Current small-balance cash-out threshold</strong> ($5,000 in 2024 terms, or $7,000)?</td><td>Avoid surprise automatic distributions for short-tenure employees.</td></tr>
+      <tr><td><strong>Frozen pension:</strong> formula, early-retirement rules, whether post-freeze service counts, lump-sum availability.</td><td>Determines the pension's value and the best commencement date.</td></tr>
+      <tr><td><strong>ARC Equalization Plan</strong> participation and payout terms.</td><td>Affects high earners' total retirement assets and tax timing.</td></tr>
+      <tr><td><strong>Does ARC apply to every salaried employee?</strong> The summary says "generally" and "if you are eligible."</td><td>Some groups may be excluded; check the client's statement.</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<!-- 15 -->
+<section class="block" id="glossary">
+  <div class="eyebrow">Section 15 · Advisor Toolkit</div>
+  <h2>Glossary</h2>
+  <dl class="gloss">
+    <dt>ARC (Automatic Retirement Contribution)</dt><dd>PepsiCo's non-elective contribution of 2% to 9% of eligible pay, based on age plus service. Paid regardless of employee saving.</dd>
+    <dt>Age + service (points)</dt><dd>The sum that sets the ARC tier. Rises about two points per year of continuous employment.</dd>
+    <dt>ARC Equalization Plan</dt><dd>A nonqualified PepsiCo plan, filed with its 10-K, related to ARC on compensation above IRS limits.</dd>
+    <dt>Eligible pay</dt><dd>Generally base pay plus annual bonus, if eligible. The base for ARC and the match.</dd>
+    <dt>Savings Plan</dt><dd>PepsiCo's name for its 401(k).</dd>
+    <dt>Match</dt><dd>50¢ per $1 on pre-tax and Roth deferrals up to 4% of pay (6% at 10+ years). After-tax isn't matched.</dd>
+    <dt>Cliff vesting</dt><dd>0% vested until a set point, then 100%. Applies to ARC and match at three years of service.</dd>
+    <dt>Auto-enrollment / auto-escalation</dt><dd>4% pre-tax default after 60 days without an election; +1% a year to 10% for hires on or after Jan 4, 2021.</dd>
+    <dt>Annual Increase Program</dt><dd>Optional scheduled yearly deferral increases of 1% or more.</dd>
+    <dt>402(g) limit</dt><dd>The cap on employee pre-tax plus Roth deferrals: $24,500 in 2026.</dd>
+    <dt>415(c) limit</dt><dd>The cap on all additions to the account, including ARC, match, and after-tax: $72,000 in 2026, excluding catch-up.</dd>
+    <dt>Catch-up / super catch-up</dt><dd>Extra deferrals for age 50+ ($8,000) and ages 60–63 ($11,250 per IRS) in 2026.</dd>
+    <dt>Roth catch-up rule</dt><dd>Catch-up must be Roth for anyone with more than $150,000 of prior-year FICA wages.</dd>
+    <dt>HCE (highly compensated employee)</dt><dd>2025 pay over $160,000 for the 2026 plan year. At PepsiCo, after-tax deferrals are capped at 10% of pay.</dd>
+    <dt>Mega-backdoor Roth</dt><dd>After-tax contributions converted promptly to Roth. Requires plan support for conversions or in-service rollovers.</dd>
+    <dt>Target Date Fund</dt><dd>A managed fund whose allocation grows more conservative toward a target year. The plan default.</dd>
+    <dt>BrokerageLink</dt><dd>Fidelity's self-directed brokerage window inside the plan. No PepsiCo oversight; extra fees.</dd>
+    <dt>Healthy Money</dt><dd>PepsiCo's free financial well-being program with PwC coaches and the <em>nudge</em> platform.</dd>
+    <dt>In-service withdrawal</dt><dd>Taking money out of the 401(k) while still employed. At PepsiCo: at 59½, after-tax and rollover money in certain circumstances, and hardship (not from company money).</dd>
+    <dt>NUA (net unrealized appreciation)</dt><dd>Tax treatment for employer stock distributed in kind from a plan: the growth is taxed as a long-term capital gain rather than ordinary income.</dd>
+    <dt>Rule of 55</dt><dd>Penalty-free 401(k) withdrawals after separating in or after the year of turning 55, while the money remains in the plan.</dd>
+  </dl>
+</section>
+
+<!-- 16 -->
+<section class="block" id="contacts">
+  <div class="eyebrow">Section 16 · Advisor Toolkit</div>
+  <h2>Contacts &amp; sources</h2>
+
+  <div class="contacts">
+    <div class="contact"><div class="cn">PepsiCo Savings &amp; Retirement Center at Fidelity</div><div class="cd">1-800-632-2014<br><a class="inline" href="https://www.netbenefits.com/pepsico" target="_blank" rel="noopener">netbenefits.com/pepsico</a><br>Enrollment, elections, ARC details, loans, withdrawals, pension questions</div></div>
+    <div class="contact"><div class="cn">Healthy Money (PwC coaches)</div><div class="cd">1-866-737-7498<br>us_financial.coaching@pwc.com<br>myhealthymoney.pepsico.com · nudge.pepsico.com</div></div>
+  </div>
+
+  <h4>Sources</h4>
+  <ul class="srcs">
+    <li>PepsiCo, <em>Retirement Benefits Summary: U.S. Salaried Employees</em>, February 2026. Primary source for all plan provisions in this guide.</li>
+    <li>IRS, <a class="inline" href="https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500" target="_blank" rel="noopener">401(k) limit increases to $24,500 for 2026</a> (IR-2025-111), and Notice 2025-67, for 2026 limits.</li>
+    <li>IRS, <a class="inline" href="https://www.irs.gov/retirement-plans/cola-increases-for-dollar-limitations-on-benefits-and-contributions" target="_blank" rel="noopener">COLA increases for dollar limitations</a>, to confirm future-year figures.</li>
+    <li>SEC EDGAR, <a class="inline" href="https://www.sec.gov/Archives/edgar/data/77476/000007747625000032/pepsico2024savingsplan.htm" target="_blank" rel="noopener">PepsiCo Savings Plan Form 11-K for 2024</a>, for withdrawals, loans, distributions, and the PepsiCo Common Stock Fund.</li>
+    <li>SEC EDGAR, <a class="inline" href="https://www.sec.gov/Archives/edgar/data/77476/000007747625000007/pepsico202410-kxexhibit1011.htm" target="_blank" rel="noopener">PepsiCo Automatic Retirement Contribution Equalization Plan</a> (exhibit 10.11 to the 2024 Form 10-K).</li>
+  </ul>
+</section>
+
+<footer class="foot">
+  <div class="ftitle">PepsiCo Retirement Benefits · Advisor Field Guide</div>
+  <div>Internal advisor reference built from PepsiCo's February 2026 benefits summary for U.S. salaried employees. Figures current as of the 2026 plan year.</div>
+  <div class="disc">For internal advisor education only; not for distribution to clients. This guide summarizes plan features and does not replace the official plan documents, which govern in any conflict. PepsiCo may amend or terminate its plans at any time. Calculators are illustrative estimates and not a guarantee of any benefit. Nothing here is tax or legal advice; confirm each client's figures in NetBenefits and with qualified professionals before acting.</div>
+</footer>
+
+</main>
+</div>
+
+<script>
+// ---- shared helpers ----
+const $ = id => document.getElementById(id);
+const fmt = n => '$' + Math.round(n).toLocaleString('en-US');
+const COMP_LIMIT = 360000, L402 = 24500, L415 = 72000;
+const ARC_BANDS = [[0,2],[35,3],[40,4],[45,5],[50,6],[55,7],[60,8],[65,9]];
+function arcRate(pts){ let r = 2; ARC_BANDS.forEach(([t,v]) => { if (pts >= t) r = v; }); return r; }
+function nextBand(pts){ const b = ARC_BANDS.find(([t]) => t > pts); return b || null; }
+
+// ---- nav active state + mobile jump ----
+const links = [...document.querySelectorAll('nav.side a.navitem')];
+const mJump = $('mJump');
+links.forEach(a => { const o = document.createElement('option'); o.value = a.getAttribute('href'); o.textContent = a.textContent.replace(/^(\d+)/, '$1 · '); mJump.appendChild(o); });
+const secs = links.map(a => document.querySelector(a.getAttribute('href')));
+const obs = new IntersectionObserver(es => {
+  es.forEach(e => {
+    if (e.isIntersecting) {
+      const id = '#' + e.target.id;
+      links.forEach(l => l.classList.toggle('active', l.getAttribute('href') === id));
+    }
+  });
+}, { rootMargin: '-45% 0px -50% 0px' });
+secs.forEach(s => s && obs.observe(s));
+
+// ---- ARC projector ----
+(function(){
+  const age = $('aAge'), svc = $('aSvc'), pay = $('aPay'), grow = $('aGrow');
+  function render(){
+    const a = +age.value, s = +svc.value, p = +pay.value, g = +grow.value / 100;
+    $('aAgeV').textContent = a; $('aSvcV').textContent = s;
+    $('aPayV').textContent = fmt(p); $('aGrowV').textContent = g ? (g*100).toFixed(1) + '%' : '0%';
+    const pts = a + s, r = arcRate(pts);
+    $('aPts').textContent = pts; $('aRate').textContent = r + '%';
+    $('aAmt').textContent = fmt(Math.min(p, COMP_LIMIT) * r / 100);
+    const nb = nextBand(pts);
+    if (nb) { const yrs = Math.ceil((nb[0] - pts) / 2); $('aNext').textContent = `${nb[1]}% in ~${yrs} yr${yrs > 1 ? 's' : ''} (at ${nb[0]} pts)`; }
+    else $('aNext').textContent = 'Top tier (9%)';
+    // bars
+    const rows = []; let prevR = r, total = 0;
+    for (let y = 0; y < 15; y++) {
+      const pt = pts + 2*y, rr = arcRate(pt), py = Math.min(p * Math.pow(1+g, y), COMP_LIMIT), amt = py * rr / 100;
+      rows.push({ y, rr, amt, step: y > 0 && rr > prevR, age: a + y }); prevR = rr; total += amt;
+    }
+    const max = Math.max(...rows.map(r => r.amt)) || 1;
+    $('aBars').innerHTML = rows.map(r => `<div class="bcol" title="Age ${r.age}: ${r.rr}% = ${fmt(r.amt)}"><div class="bseg ${r.step ? 's-int' : 's-basic'}" style="height:${Math.max(2, r.amt/max*120)}px"></div><div class="blab">${r.age}</div></div>`).join('');
+    $('aNote').innerHTML = `Ages shown under each bar. Over 15 years: <strong>${fmt(total)}</strong> of ARC before investment growth${r === 9 ? '.' : `, with the rate reaching <strong>${rows[14].rr}%</strong> by age ${a + 14}.`}`;
+  }
+  [age, svc, pay, grow].forEach(el => el.addEventListener('input', render)); render();
+})();
+
+// ---- Contribution & company-money calculator ----
+(function(){
+  const ids = ['cBase','cBonus','cAge','cSvc','cDef','cAt','cHce','cFica'];
+  const months = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  function render(){
+    const base = +$('cBase').value, bonus = +$('cBonus').value, age = +$('cAge').value, svc = +$('cSvc').value;
+    const defR = +$('cDef').value / 100; let atR = +$('cAt').value / 100;
+    $('cBaseV').textContent = fmt(base); $('cBonusV').textContent = fmt(bonus);
+    $('cAgeV').textContent = age; $('cSvcV').textContent = svc;
+    $('cDefV').textContent = Math.round(defR*100) + '%'; $('cAtV').textContent = Math.round(atR*100) + '%';
+    const gross = base + bonus;
+    const hce = $('cHce').value === 'auto' ? gross > 160000 : $('cHce').value === 'yes';
+    const ficaHi = $('cFica').value === 'auto' ? gross > 150000 : $('cFica').value === 'yes';
+    let atCapped = false; if (hce && atR > 0.10) { atR = 0.10; atCapped = true; }
+    const catchLim = age >= 60 && age <= 63 ? 11250 : (age >= 50 ? 8000 : 0);
+    const matchCap = svc >= 10 ? 0.06 : 0.04;
+    const arcR = arcRate(age + svc) / 100;
+
+    let cum = 0, defReg = 0, defCU = 0, arc = 0, match = 0, at = 0, stopCheck = null, lostMatch = 0, atStop = null;
+    for (let i = 1; i <= 26; i++) {
+      let pc = base / 26 + (i === 6 ? bonus : 0);
+      const elig = Math.max(0, Math.min(pc, COMP_LIMIT - cum)); cum += elig;
+      // deferrals
+      let want = defR * elig, d = 0;
+      const regRoom = L402 - defReg; const dReg = Math.min(want, regRoom); defReg += dReg; d += dReg; want -= dReg;
+      if (want > 0 && catchLim) { const cu = Math.min(want, catchLim - defCU); defCU += cu; d += cu; }
+      if (defR > 0 && d < defR * elig - 0.5 && stopCheck === null) stopCheck = i;
+      const m = 0.5 * Math.min(d, matchCap * elig); match += m;
+      lostMatch += 0.5 * Math.min(defR, matchCap) * elig - m;
+      arc += arcR * elig;
+      // after-tax, limited by remaining 415(c) room (catch-up excluded)
+      const used = defReg + arc + match + at;
+      const a = Math.max(0, Math.min(atR * elig, L415 - used));
+      if (atR > 0 && a < atR * elig - 0.5 && atStop === null) atStop = i;
+      at += a;
+    }
+    const total = defReg + defCU + arc + match + at;
+    const room = Math.max(0, L415 - (defReg + arc + match + at));
+    const fullMatch = 0.5 * matchCap * Math.min(gross, COMP_LIMIT);
+
+    $('oArc').textContent = fmt(arc); $('oArcN').textContent = `${Math.round(arcR*100)}% · ${age + svc} points`;
+    $('oMatch').textContent = fmt(match);
+    $('oMatchN').textContent = defR >= matchCap ? (lostMatch > 1 ? `Max is ${fmt(fullMatch)}` : 'Full match captured') : `Defer ${matchCap*100}% for the full ${fmt(fullMatch)}`;
+    $('oDef').textContent = fmt(defReg + defCU);
+    $('oDefN').textContent = catchLim ? `${fmt(defReg)} regular + ${fmt(defCU)} catch-up${defCU > 0 && ficaHi ? ' (Roth required)' : ''}` : `Limit ${fmt(L402)}`;
+    $('oAt').textContent = fmt(at); $('oAtN').textContent = atCapped ? 'Capped at 10% of pay (HCE)' : (hce ? 'HCE: 10% of pay max' : 'Not matched');
+    $('oTot').textContent = fmt(total);
+    $('oTotN').textContent = `Company money: ${fmt(arc + match)} (${(100*(arc+match)/Math.max(1, Math.min(gross, COMP_LIMIT))).toFixed(1)}% of pay)`;
+    $('oRoom').textContent = fmt(room); $('oRoomN').textContent = 'Available for after-tax, before HCE and plan limits';
+
+    const msgs = [];
+    if (stopCheck) {
+      const mo = months[Math.min(11, Math.floor((stopCheck - 1) * 12 / 26))];
+      msgs.push(['warn', `Deferrals hit the annual limit around paycheck ${stopCheck} (${mo}).`, lostMatch > 1 ? `Without a year-end true-up, about <strong>${fmt(lostMatch)}</strong> of match is lost on the remaining paychecks. Lower the rate to spread deferrals across the year.` : 'No match is lost at this rate, because the match cap was already reached on earlier checks.']);
+    } else if (defR < matchCap) {
+      msgs.push(['warn', `Leaving ${fmt(fullMatch - match)} of match on the table.`, `Raise deferrals to at least ${matchCap*100}% of pay${svc >= 10 ? ' (the 10+ year cap)' : ''}.`]);
+    }
+    if (atStop) msgs.push(['warn', `After-tax contributions stop around paycheck ${atStop}.`, 'The $72,000 annual additions limit is reached; excess would be refunded.']);
+    if (catchLim && ficaHi) msgs.push(['met', 'Catch-up contributions must be Roth.', 'Prior-year FICA wages over $150,000.']);
+    if (svc < 3) msgs.push(['warn', `ARC and match are not yet vested (${svc} of 3 years).`, `Leaving before three years forfeits all ${fmt(arc + match)} of this year's company money, plus prior years'.`]);
+    if (gross > COMP_LIMIT) msgs.push(['met', 'Pay above the $360,000 compensation limit is excluded.', 'ARC on the excess may be covered by the nonqualified ARC Equalization Plan. Confirm participation.']);
+    if (!msgs.length) msgs.push(['met', 'Full match captured, deferrals last all year.', 'Next step: consider whether 415(c) room should go to after-tax.']);
+    $('cBanner').innerHTML = msgs.map(([c, t, s]) => `<div class="status-banner ${c === 'warn' ? 'notmet' : 'met'}">${t}<span class="sb-sub">${s}</span></div>`).join('');
+  }
+  ids.forEach(id => $(id).addEventListener('input', render)); render();
+})();
+
+</script>
+</body>
+</html>
